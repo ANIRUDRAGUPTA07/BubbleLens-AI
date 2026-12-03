@@ -1,0 +1,14 @@
+node_modules
+dist
+deploy
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.venv
+backend/__pycache__
+backend/**/__pycache__
+.pytest_cache
+*.local
+.DS_Store
+coverage
